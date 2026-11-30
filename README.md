@@ -20,9 +20,9 @@ You can check out my recent demo sites, pricing, and service details on my [Hire
 ## Get in Touch
 
 - **Website:** [digitaltoolsreviews.com](https://digitaltoolsreviews.com)
-- **Facebook:** [://facebook.com](https://www.://facebook.com)
-- **LinkedIn:** [://linkedin.com](https://www.://linkedin.com)
-- **Pinterest:** [://pinterest.com](https://www.://pinterest.com)
-- **X (Twitter):** [://x.com](https://://x.com)
-- **WhatsApp:** [Chat on WhatsApp (+8801918419023)](https://wa.me)
+- **Facebook:** [://facebook.com](https://www.facebook.com/shoikotjamilwebdeveloper)
+- **LinkedIn:** [://linkedin.com](https://www.linkedin.com/in/shoikot-jamil)
+- **Pinterest:** [://pinterest.com](https://www.pinterest.com/shoikotjamil)
+- **X (Twitter):** [://x.com](https://x.com/shoikotjamil)
+- **WhatsApp:** [Chat on WhatsApp (+8801918419023)](https://wa.me/8801918419023)
 - **Email:** [digitaltoolreviews@gmail.com](mailto:digitaltoolreviews@gmail.com)
